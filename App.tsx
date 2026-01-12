@@ -21,7 +21,7 @@ import {
   Lightbulb
 } from 'lucide-react';
 import { TechniqueType, TECHNIQUES } from './types';
-import { analyzeAndSolve, EnhancedSolution } from './services/geminiService';
+import { analyzeAndSolve, EnhancedSolution } from './geminiService';
 
 interface Toast {
   id: number;
